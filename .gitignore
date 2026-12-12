@@ -1,0 +1,57 @@
+### Gradle ###
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/**/build/
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/**/out/
+
+.run/
+
+### Eclipse ###
+.apt_generated
+.classpath
+.eclipse/
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/**/bin/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+
+### Minecraft Modding ###
+run/
+!**/src/**/run/
+**/src/generated/**/.cache/
+repo/
+!**/src/**/repo/
+
+# Standard Gradle/Fabric/NeoForge ignores (added 2026-12-12)
+.gradle/
+classes/
+run-*/
+runs/
+logs/
+*.log
+.settings/
+.architectury-transformer/
+remappedSrc/
+*.jar
+!**/gradle/wrapper/gradle-wrapper.jar
+.env
+.env.*
+*.hprof
+hs_err_*.log
