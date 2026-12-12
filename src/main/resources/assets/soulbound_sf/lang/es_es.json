@@ -1,0 +1,14 @@
+{
+  "enchantment.soulbound_sf.soulbound": "Ligado al alma",
+  "enchantment.soulbound_sf.soulbound.desc": "El objeto se queda contigo al morir y vuelve cuando reapareces.",
+
+  "soulbound_sf.configuration.title": "Configuración de Soulbound Enchant",
+  "soulbound_sf.configuration.section.soulbound.sf.common.toml": "Soulbound Enchant",
+  "soulbound_sf.configuration.section.soulbound.sf.common.toml.title": "Soulbound Enchant",
+  "soulbound_sf.configuration.durability_loss": "Pérdida de durabilidad",
+  "soulbound_sf.configuration.durability_loss.tooltip": "Durabilidad que pierden los objetos ligados al alma al devolverse al reaparecer.",
+  "soulbound_sf.configuration.durability_loss_enabled": "Activada",
+  "soulbound_sf.configuration.durability_loss_enabled.tooltip": "Si está activada, los objetos ligados al alma con durabilidad la pierden al reaparecer.",
+  "soulbound_sf.configuration.durability_loss_percent": "Porcentaje",
+  "soulbound_sf.configuration.durability_loss_percent.tooltip": "Durabilidad perdida, en porcentaje de la durabilidad máxima del objeto. Nunca llega a romperlo."
+}

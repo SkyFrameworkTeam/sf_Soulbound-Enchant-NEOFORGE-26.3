@@ -1,0 +1,14 @@
+{
+  "enchantment.soulbound_sf.soulbound": "Soulbound",
+  "enchantment.soulbound_sf.soulbound.desc": "The item stays with you when you die and returns when you respawn.",
+
+  "soulbound_sf.configuration.title": "Soulbound Enchant Configuration",
+  "soulbound_sf.configuration.section.soulbound.sf.common.toml": "Soulbound Enchant",
+  "soulbound_sf.configuration.section.soulbound.sf.common.toml.title": "Soulbound Enchant",
+  "soulbound_sf.configuration.durability_loss": "Durability Loss",
+  "soulbound_sf.configuration.durability_loss.tooltip": "Durability lost by Soulbound items when they are returned on respawn.",
+  "soulbound_sf.configuration.durability_loss_enabled": "Enabled",
+  "soulbound_sf.configuration.durability_loss_enabled.tooltip": "If enabled, damageable Soulbound items lose durability on respawn.",
+  "soulbound_sf.configuration.durability_loss_percent": "Percentage",
+  "soulbound_sf.configuration.durability_loss_percent.tooltip": "Durability lost, as a percentage of the item's maximum durability. It never breaks the item."
+}
