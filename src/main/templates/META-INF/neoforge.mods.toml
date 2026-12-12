@@ -1,0 +1,33 @@
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+iconFile ="icon.png"
+authors="${mod_authors}"
+description='''
+Adds a single enchantment, Soulbound: enchanted items stay with you when you die and come back when you respawn.
+'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[26.3.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+# Optional: when Waystones is installed, its Warp Stone can carry Soulbound (via an optional tag entry).
+[[dependencies.${mod_id}]]
+    modId="waystones"
+    type="optional"
+    versionRange="*"
+    ordering="NONE"
+    side="BOTH"
