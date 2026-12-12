@@ -1,0 +1,21 @@
+{
+  "anvil_cost": 2,
+  "description": {
+    "translate": "enchantment.soulbound_sf.soulbound"
+  },
+  "exclusive_set": "#soulbound_sf:exclusive_set/soulbound",
+  "max_cost": {
+    "base": 65,
+    "per_level_above_first": 0
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 15,
+    "per_level_above_first": 0
+  },
+  "slots": [
+    "any"
+  ],
+  "supported_items": "#soulbound_sf:soulbound_enchantable",
+  "weight": 5
+}
